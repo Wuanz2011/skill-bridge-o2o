@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILL BRIDGE O2O - Đào Tạo Kỹ Năng Mềm Chuyên Sâu</title>
+    <!-- Tải Tailwind CSS cho styling hiện đại và responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tải thư viện Lucide Icons (phổ biến với Gen Z/Beta) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Thiết lập font Inter cho toàn bộ trang web */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Màu nền nhẹ */
+            color: #1e293b; /* Màu chữ mặc định (slate-800) */
+        }
+        /* Style cho nút CTA chính (vibrant and professional) */
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(79, 70, 229, 0.6);
+        }
+        /* Style cho khối O2O - tạo hiệu ứng chiều sâu */
+        .o2o-card {
+            transition: transform 0.3s ease;
+        }
+        .o2o-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-indigo-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 tracking-wider">SKILL BRIDGE<span class="text-cyan-500 text-sm align-top ml-1">O2O</span></a>
+            
+            <!-- Menu cho Desktop -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#o2o" class="text-slate-600 hover:text-indigo-600 transition">Mô Hình O2O</a>
+                <a href="#online" class="text-slate-600 hover:text-indigo-600 transition">Khóa Học Online</a>
+                <a href="#workshop" class="text-slate-600 hover:text-indigo-600 transition">Workshop Thực Chiến</a>
+                <a href="#contact" class="text-slate-600 hover:text-indigo-600 transition">Liên Hệ</a>
+            </nav>
+
+            <a href="#cta" class="hidden md:block bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-4 rounded-lg cta-button text-sm">
+                Bắt Đầu Ngay
+            </a>
+            
+            <!-- Icon Menu Mobile -->
+            <button id="mobile-menu-button" class="md:hidden text-indigo-600 p-2 rounded-lg hover:bg-indigo-50 transition">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu (Ẩn, hiển thị bằng JS) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-indigo-100">
+            <nav class="px-2 pt-2 pb-4 space-y-1 sm:px-3 flex flex-col">
+                <a href="#o2o" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50">Mô Hình O2O</a>
+                <a href="#online" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50">Khóa Học Online</a>
+                <a href="#workshop" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50">Workshop Thực Chiến</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-indigo-50">Liên Hệ</a>
+                <a href="#cta" class="block px-3 py-2 mt-2 rounded-md text-base font-medium text-white bg-cyan-500 text-center hover:bg-cyan-600">Bắt Đầu Ngay</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section: Nâng Tầm Kỹ Năng -->
+    <section class="relative bg-white py-24 sm:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <!-- Badge năng động -->
+            <span class="inline-flex items-center rounded-full bg-indigo-100 px-3 py-1 text-sm font-medium text-indigo-700 ring-1 ring-inset ring-indigo-200 mb-6">
+                <i data-lucide="zap" class="w-4 h-4 mr-1 text-cyan-500"></i>
+                #GenKZReady: Kỹ năng mềm cho thế hệ mới
+            </span>
+
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 mb-6 leading-tight">
+                Nâng Tầm <span class="text-indigo-600">Kỹ Năng</span>.<br class="hidden sm:inline"> Dẫn Đầu <span class="text-cyan-500">Tương Lai</span>.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-600 mb-10 max-w-3xl mx-auto">
+                Mô hình **Online-to-Offline (O2O) đột phá** giúp bạn học nền tảng vững chắc Online, và biến kiến thức thành kỹ năng thực tế tại mạng lưới Workshop Thực Chiến Toàn quốc.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#online" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-xl cta-button text-lg">
+                    Khám Phá Khóa Học
+                </a>
+                <a href="#workshop" class="w-full sm:w-auto bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-bold py-3 px-8 rounded-xl transition text-lg">
+                    Tìm Workshop Gần Nhất
+                </a>
+            </div>
+        </div>
+
+        <!-- Hình ảnh đại diện (Placeholder) -->
+        <div class="mt-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-indigo-50 rounded-3xl p-6 shadow-xl border-4 border-indigo-200">
+                <div class="w-full h-64 bg-indigo-100 rounded-2xl flex items-center justify-center text-slate-500 border border-dashed border-indigo-400">
+                    <div class="text-center">
+                        <i data-lucide="globe" class="w-10 h-10 mx-auto mb-2 text-indigo-400"></i>
+                        <p class="font-medium">Hình ảnh nền tảng học tập & mạng lưới Workshop (Mô phỏng)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O2O Model Section -->
+    <section id="o2o" class="py-20 sm:py-24 bg-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-slate-900 mb-4">Mô Hình <span class="text-indigo-600">O2O Độc Quyền</span> Của Skill Bridge</h2>
+            <p class="text-xl text-slate-600 mb-16 max-w-3xl mx-auto">
+                Linh hoạt trong học tập, sâu sắc trong thực hành. Đây là cách thế hệ Z & Beta làm chủ kỹ năng.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- 1. ONLINE -->
+                <div class="o2o-card bg-white p-8 rounded-2xl shadow-lg border-t-4 border-cyan-500">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-cyan-100 text-cyan-600 mb-4">
+                        <i data-lucide="monitor" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-3">1. ONLINE: Nền Tảng Chắc Chắn</h3>
+                    <p class="text-slate-600">
+                        Hệ thống E-learning với nội dung kỹ năng mềm được thiết kế chuyên sâu, học theo lộ trình cá nhân hóa, và cộng đồng học tập trực tuyến (Social Learning) sôi nổi 24/7.
+                    </p>
+                </div>
+                
+                <!-- 2. TO (Cầu Nối) -->
+                <div class="o2o-card bg-white p-8 rounded-2xl shadow-lg border-t-4 border-indigo-500">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-indigo-100 text-indigo-600 mb-4">
+                        <i data-lucide="arrow-right-left" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-3">2. BRIDGE: Kết Nối & Vận Dụng</h3>
+                    <p class="text-slate-600">
+                        Áp dụng kiến thức Online vào các tình huống thực tế ảo (Simulations) hoặc các bài tập Case Study chuẩn bị cho giai đoạn thực chiến Offline.
+                    </p>
+                </div>
+                
+                <!-- 3. OFFLINE -->
+                <div class="o2o-card bg-white p-8 rounded-2xl shadow-lg border-t-4 border-indigo-600">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-indigo-100 text-indigo-600 mb-4">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-3">3. OFFLINE: Workshop Thực Chiến</h3>
+                    <p class="text-slate-600">
+                        Mạng lưới Workshop thực tế tại các địa điểm chiến lược. Thực hành kỹ năng dưới sự hướng dẫn trực tiếp của Mentor chuyên nghiệp. Đánh giá và Phản hồi *ngay lập tức*.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Khóa Học Online Chuyên Sâu -->
+    <section id="online" class="py-20 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-slate-900 mb-3 text-center">Học Liệu Online <span class="text-cyan-500">Hiện Đại Hóa</span></h2>
+            <p class="text-xl text-slate-600 mb-12 text-center max-w-2xl mx-auto">
+                Các khóa học được tối ưu hóa cho Mobile, tập trung vào Micro-learning và nội dung có thể áp dụng ngay.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Khối kỹ năng 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-slate-100 hover:shadow-lg transition">
+                    <i data-lucide="message-square" class="w-8 h-8 text-indigo-600 mb-3"></i>
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Giao Tiếp Đỉnh Cao</h4>
+                    <p class="text-slate-600 text-sm">Nghệ thuật trình bày và đàm phán hiệu quả trong môi trường số.</p>
+                </div>
+                <!-- Khối kỹ năng 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-slate-100 hover:shadow-lg transition">
+                    <i data-lucide="brain" class="w-8 h-8 text-indigo-600 mb-3"></i>
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Tư Duy Phản Biện</h4>
+                    <p class="text-slate-600 text-sm">Phân tích đa chiều, đưa ra quyết định dựa trên dữ liệu (Data-driven).</p>
+                </div>
+                <!-- Khối kỹ năng 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-slate-100 hover:shadow-lg transition">
+                    <i data-lucide="zap" class="w-8 h-8 text-indigo-600 mb-3"></i>
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Quản Lý Cảm Xúc</h4>
+                    <p class="text-slate-600 text-sm">Vững vàng tâm lý, làm việc hiệu suất cao dưới áp lực liên tục.</p>
+                </div>
+                <!-- Khối kỹ năng 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-slate-100 hover:shadow-lg transition">
+                    <i data-lucide="rocket" class="w-8 h-8 text-indigo-600 mb-3"></i>
+                    <h4 class="text-xl font-bold text-slate-800 mb-2">Lãnh Đạo Tương Lai</h4>
+                    <p class="text-slate-600 text-sm">Dẫn dắt nhóm, truyền cảm hứng và xây dựng văn hóa đội ngũ.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#online" class="inline-flex items-center text-indigo-600 hover:text-indigo-800 font-medium transition">
+                    Xem toàn bộ danh mục khóa học
+                    <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop Thực Chiến (Offline Focus) -->
+    <section id="workshop" class="py-20 sm:py-24 bg-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Nội dung Workshop -->
+                <div>
+                    <span class="inline-block rounded-full bg-cyan-500 px-3 py-1 text-sm font-medium text-white mb-4">
+                        OFFLINE EXPERIENCE
+                    </span>
+                    <h2 class="text-4xl font-extrabold mb-4">Mạng Lưới Workshop Thực Chiến</h2>
+                    <p class="text-xl text-slate-300 mb-8">
+                        Đây là nơi kiến thức Online được "kiểm chứng" trong môi trường áp dụng thực tế. Workshop không phải là buổi giảng, mà là **phòng thí nghiệm kỹ năng**.
+                    </p>
+                    
+                    <ul class="space-y-4 text-slate-200">
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-cyan-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="font-medium">Mentor Là Chuyên Gia Thực Tế:</span> 100% người hướng dẫn đang làm việc tại các tập đoàn lớn.
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-cyan-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="font-medium">Phản Hồi Trực Tiếp:</span> Nhận feedback chi tiết, *real-time* ngay sau mỗi bài tập tình huống.
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-cyan-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="font-medium">Networking & Cộng Đồng:</span> Gặp gỡ và kết nối với những người cùng chí hướng.
+                        </li>
+                    </ul>
+
+                    <div class="mt-8">
+                        <a href="#workshop-map" class="inline-flex items-center bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-xl cta-button">
+                            <i data-lucide="map-pin" class="w-5 h-5 mr-2"></i>
+                            Tìm Địa Điểm Workshop
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Placeholder cho Workshop Map -->
+                <div class="lg:h-full min-h-[300px] bg-slate-700 rounded-2xl shadow-xl p-8 flex items-center justify-center border-4 border-indigo-600">
+                    <div class="text-center">
+                        <i data-lucide="building-2" class="w-10 h-10 mx-auto mb-2 text-indigo-400"></i>
+                        <p class="text-slate-400 font-medium">Bản đồ mạng lưới Workshop (Mô phỏng)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section: Lời chứng thực (Social Proof - Quan trọng với Gen Z) -->
+    <section class="py-20 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-slate-900 mb-10">Học Viên Nói Gì Về <span class="text-indigo-600">SKILL BRIDGE</span>?</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Lời chứng thực 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-2 border-cyan-400">
+                    <p class="italic text-slate-700 mb-4">"Mình là Gen Z, và mình ghét học lý thuyết suông. Mô hình O2O này đúng chất mình cần: học nhanh online, rồi quăng mình vào Workshop thực chiến để áp dụng liền. Điểm 10!"</p>
+                    <div class="flex items-center justify-center mt-4">
+                        <img src="https://placehold.co/40x40/5b21b6/ffffff?text=Z" alt="Avatar học viên" class="w-10 h-10 rounded-full mr-3 border-2 border-cyan-500">
+                        <div>
+                            <p class="font-bold text-slate-800">Nguyễn Văn An</p>
+                            <p class="text-sm text-slate-500">Sinh viên năm 3, Gen Z</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lời chứng thực 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-2 border-cyan-400">
+                    <p class="italic text-slate-700 mb-4">"Khóa Online về Lãnh Đạo Tương Lai rất chi tiết. Quan trọng là Mentor Offline cực kỳ nhiệt tình, chỉ ra những điểm yếu mình không hề nhận ra qua màn hình."</p>
+                    <div class="flex items-center justify-center mt-4">
+                        <img src="https://placehold.co/40x40/5b21b6/ffffff?text=Y" alt="Avatar học viên" class="w-10 h-10 rounded-full mr-3 border-2 border-cyan-500">
+                        <div>
+                            <p class="font-bold text-slate-800">Trần Thị Bích</p>
+                            <p class="text-sm text-slate-500">Chuyên viên Marketing, Gen Y</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lời chứng thực 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-2 border-cyan-400">
+                    <p class="italic text-slate-700 mb-4">"Con tôi (Gen Alpha/Beta) rất hứng thú với các buổi workshop. Không chỉ học, cháu còn biết cách giao tiếp tốt hơn, rất đáng đầu tư cho tương lai."</p>
+                    <div class="flex items-center justify-center mt-4">
+                        <img src="https://placehold.co/40x40/5b21b6/ffffff?text=P" alt="Avatar phụ huynh" class="w-10 h-10 rounded-full mr-3 border-2 border-cyan-500">
+                        <div>
+                            <p class="font-bold text-slate-800">Lê Hoàng Long</p>
+                            <p class="text-sm text-slate-500">Phụ huynh, Gen X</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="py-16 bg-indigo-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Sẵn Sàng Thay Đổi Để <span class="text-cyan-300">Dẫn Đầu</span>?</h2>
+            <p class="text-xl text-indigo-200 mb-8">
+                Hơn 10,000 học viên đã tin tưởng mô hình O2O của Skill Bridge. Đừng chần chừ, hãy bắt đầu hành trình phát triển kỹ năng của bạn ngay hôm nay.
+            </p>
+            <a href="#" class="inline-block bg-white hover:bg-slate-100 text-indigo-600 font-bold py-3 px-8 rounded-xl cta-button text-lg">
+                ĐĂNG KÝ HỌC THỬ MIỄN PHÍ
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Cột 1: Logo & Slogan -->
+                <div>
+                    <a href="#" class="text-2xl font-bold text-indigo-400 tracking-wider">SKILL BRIDGE<span class="text-cyan-500 text-sm align-top ml-1">O2O</span></a>
+                    <p class="text-sm text-slate-400 mt-2">Nền tảng đào tạo kỹ năng mềm chuyên sâu thế hệ mới.</p>
+                </div>
+                <!-- Cột 2: Sản phẩm -->
+                <div>
+                    <h5 class="font-semibold text-white mb-3">Sản Phẩm</h5>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#online" class="hover:text-cyan-400 transition">Khóa học E-learning</a></li>
+                        <li><a href="#workshop" class="hover:text-cyan-400 transition">Mạng lưới Workshop</a></li>
+                        <li><a href="#" class="hover:text-cyan-400 transition">Cộng đồng học tập</a></li>
+                    </ul>
+                </div>
+                <!-- Cột 3: Hỗ trợ -->
+                <div>
+                    <h5 class="font-semibold text-white mb-3">Hỗ Trợ</h5>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#" class="hover:text-cyan-400 transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-cyan-400 transition">Chính sách bảo mật</a></li>
+                        <li><a href="#" class="hover:text-cyan-400 transition">Điều khoản dịch vụ</a></li>
+                    </ul>
+                </div>
+                <!-- Cột 4: Liên hệ -->
+                <div>
+                    <h5 class="font-semibold text-white mb-3">Liên Hệ</h5>
+                    <p class="text-sm text-slate-400">Email: contact@skillbridge.vn</p>
+                    <p class="text-sm text-slate-400">Hotline: 1900 6868</p>
+                    <div class="flex space-x-3 mt-3">
+                        <!-- Icons mạng xã hội (Placeholder) -->
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-10 pt-6 border-t border-slate-700 text-center">
+                <p class="text-sm text-slate-400">&copy; 2025 SKILL BRIDGE O2O Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript cho Mobile Menu và Lucide Icons -->
+    <script>
+        // Khởi tạo Lucide Icons
+        lucide.createIcons();
+
+        // Xử lý Mobile Menu
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // Tự động đóng menu khi chọn link (chỉ áp dụng cho mobile)
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                const menu = document.getElementById('mobile-menu');
+                if (!menu.classList.contains('hidden')) {
+                    menu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
